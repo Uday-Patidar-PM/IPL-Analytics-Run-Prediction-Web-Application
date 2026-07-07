@@ -1,0 +1,4 @@
+Best Model: XGBoost
+Linear Regression Baseline - Test MAE: 17.18 runs, R2: 0.5487
+Random Forest - Test MAE: 18.27 runs, R2: 0.4527
+XGBoost - Test MAE: 17.97 runs, R2: 0.4845

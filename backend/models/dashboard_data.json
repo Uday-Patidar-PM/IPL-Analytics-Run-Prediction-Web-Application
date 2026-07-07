@@ -1,0 +1,253 @@
+{
+    "venues": [
+        {
+            "venue": "Arun Jaitley Stadium",
+            "avg_1st_innings": 172.97916666666666,
+            "avg_2nd_innings": 157.25
+        },
+        {
+            "venue": "Brabourne Stadium",
+            "avg_1st_innings": 178.5185185185185,
+            "avg_2nd_innings": 166.11111111111111
+        },
+        {
+            "venue": "Dr DY Patil Sports Academy",
+            "avg_1st_innings": 159.64864864864865,
+            "avg_2nd_innings": 148.0
+        },
+        {
+            "venue": "Dubai International Cricket Stadium",
+            "avg_1st_innings": 163.7608695652174,
+            "avg_2nd_innings": 149.08695652173913
+        },
+        {
+            "venue": "Eden Gardens",
+            "avg_1st_innings": 168.27272727272728,
+            "avg_2nd_innings": 155.12121212121212
+        },
+        {
+            "venue": "M Chinnaswamy Stadium",
+            "avg_1st_innings": 173.70833333333334,
+            "avg_2nd_innings": 158.38541666666666
+        },
+        {
+            "venue": "MA Chidambaram Stadium",
+            "avg_1st_innings": 163.86813186813185,
+            "avg_2nd_innings": 150.0989010989011
+        },
+        {
+            "venue": "Maharashtra Cricket Association Stadium",
+            "avg_1st_innings": 168.28571428571428,
+            "avg_2nd_innings": 149.28571428571428
+        },
+        {
+            "venue": "Narendra Modi Stadium",
+            "avg_1st_innings": 180.37777777777777,
+            "avg_2nd_innings": 164.46666666666667
+        },
+        {
+            "venue": "Punjab Cricket Association IS Bindra Stadium",
+            "avg_1st_innings": 168.27868852459017,
+            "avg_2nd_innings": 157.36065573770492
+        },
+        {
+            "venue": "Rajiv Gandhi International Stadium",
+            "avg_1st_innings": 165.3048780487805,
+            "avg_2nd_innings": 154.5
+        },
+        {
+            "venue": "Sawai Mansingh Stadium",
+            "avg_1st_innings": 157.68085106382978,
+            "avg_2nd_innings": 145.80851063829786
+        },
+        {
+            "venue": "Sharjah Cricket Stadium",
+            "avg_1st_innings": 159.03571428571428,
+            "avg_2nd_innings": 147.5
+        },
+        {
+            "venue": "Sheikh Zayed Stadium",
+            "avg_1st_innings": 158.86206896551724,
+            "avg_2nd_innings": 145.6206896551724
+        },
+        {
+            "venue": "Wankhede Stadium",
+            "avg_1st_innings": 170.52,
+            "avg_2nd_innings": 159.912
+        }
+    ],
+    "seasons": [
+        {
+            "season": "2008",
+            "avg_1st_innings": 160.9655172413793
+        },
+        {
+            "season": "2009",
+            "avg_1st_innings": 150.26315789473685
+        },
+        {
+            "season": "2010",
+            "avg_1st_innings": 164.78333333333333
+        },
+        {
+            "season": "2011",
+            "avg_1st_innings": 153.70833333333334
+        },
+        {
+            "season": "2012",
+            "avg_1st_innings": 157.54054054054055
+        },
+        {
+            "season": "2013",
+            "avg_1st_innings": 155.89473684210526
+        },
+        {
+            "season": "2014",
+            "avg_1st_innings": 163.06666666666666
+        },
+        {
+            "season": "2015",
+            "avg_1st_innings": 165.2982456140351
+        },
+        {
+            "season": "2016",
+            "avg_1st_innings": 162.6
+        },
+        {
+            "season": "2017",
+            "avg_1st_innings": 165.77966101694915
+        },
+        {
+            "season": "2018",
+            "avg_1st_innings": 172.46666666666667
+        },
+        {
+            "season": "2019",
+            "avg_1st_innings": 168.5084745762712
+        },
+        {
+            "season": "2020/21",
+            "avg_1st_innings": 169.5
+        },
+        {
+            "season": "2021",
+            "avg_1st_innings": 159.31666666666666
+        },
+        {
+            "season": "2022",
+            "avg_1st_innings": 171.1216216216216
+        },
+        {
+            "season": "2023",
+            "avg_1st_innings": 183.5205479452055
+        },
+        {
+            "season": "2024",
+            "avg_1st_innings": 189.59154929577466
+        },
+        {
+            "season": "2025",
+            "avg_1st_innings": 190.3943661971831
+        }
+    ],
+    "teams": [
+        {
+            "team": "Gujarat Titans",
+            "matches_played": 60,
+            "wins": 37,
+            "win_rate": 61.67
+        },
+        {
+            "team": "Chennai Super Kings",
+            "matches_played": 251,
+            "wins": 142,
+            "win_rate": 56.57
+        },
+        {
+            "team": "Mumbai Indians",
+            "matches_played": 277,
+            "wins": 153,
+            "win_rate": 55.23
+        },
+        {
+            "team": "Lucknow Super Giants",
+            "matches_played": 57,
+            "wins": 30,
+            "win_rate": 52.63
+        },
+        {
+            "team": "Kolkata Knight Riders",
+            "matches_played": 263,
+            "wins": 135,
+            "win_rate": 51.33
+        },
+        {
+            "team": "Rajasthan Royals",
+            "matches_played": 233,
+            "wins": 117,
+            "win_rate": 50.21
+        },
+        {
+            "team": "Rising Pune Supergiant",
+            "matches_played": 30,
+            "wins": 15,
+            "win_rate": 50.0
+        },
+        {
+            "team": "Royal Challengers Bangalore",
+            "matches_played": 267,
+            "wins": 133,
+            "win_rate": 49.81
+        },
+        {
+            "team": "Punjab Kings",
+            "matches_played": 262,
+            "wins": 123,
+            "win_rate": 46.95
+        },
+        {
+            "team": "Sunrisers Hyderabad",
+            "matches_played": 270,
+            "wins": 125,
+            "win_rate": 46.3
+        },
+        {
+            "team": "Delhi Capitals",
+            "matches_played": 263,
+            "wins": 120,
+            "win_rate": 45.63
+        },
+        {
+            "team": "Gujarat Lions",
+            "matches_played": 30,
+            "wins": 13,
+            "win_rate": 43.33
+        },
+        {
+            "team": "Kochi Tuskers Kerala",
+            "matches_played": 14,
+            "wins": 6,
+            "win_rate": 42.86
+        },
+        {
+            "team": "Pune Warriors",
+            "matches_played": 45,
+            "wins": 12,
+            "win_rate": 26.67
+        }
+    ],
+    "toss": [
+        {
+            "decision": "field",
+            "total": 759,
+            "wins": 414,
+            "win_rate": 54.55
+        },
+        {
+            "decision": "bat",
+            "total": 402,
+            "wins": 185,
+            "win_rate": 46.02
+        }
+    ]
+}
